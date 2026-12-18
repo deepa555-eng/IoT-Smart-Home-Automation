@@ -1,0 +1,73 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Home Automation</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Smart Home Automation</h1>
+        <p>Control your home from anywhere</p>
+    </header>
+
+    <main class="container">
+
+        <section class="status">
+            <h2>Home Dashboard</h2>
+            <p id="home-status">All systems are working</p>
+        </section>
+
+        <section class="devices">
+
+            <div class="device-card">
+                <h2>Living Room Light 💡</h2>
+                <p id="living-status">OFF</p>
+                <button id="living-button"
+                    onclick="toggleDevice('living')">
+                    Turn ON
+                </button>
+            </div>
+
+            <div class="device-card">
+                <h2>Bedroom Light 💡</h2>
+                <p id="bedroom-status">OFF</p>
+                <button id="bedroom-button"
+                    onclick="toggleDevice('bedroom')">
+                    Turn ON
+                </button>
+            </div>
+
+            <div class="device-card">
+                <h2>Kitchen Light 💡</h2>
+                <p id="kitchen-status">OFF</p>
+                <button id="kitchen-button"
+                    onclick="toggleDevice('kitchen')">
+                    Turn ON
+                </button>
+            </div>
+
+        </section>
+
+        <section class="summary">
+            <h2>Device Summary</h2>
+            <p>Total Devices: 3</p>
+            <p id="active-count">Active Devices: 0</p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>IoT Smart Home Automation Project</p>
+        <p>Developed using HTML, CSS and JavaScript</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
+
